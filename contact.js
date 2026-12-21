@@ -30,6 +30,11 @@
       if(!response.ok)throw Error('Submission failed');
       form.reset();
       show('Thank you! Your form has been submitted successfully. I will get back to you within 24 hours.','success');
+      form.before(status);
+      form.remove();
+      document.querySelector('.contact-page .page-title')?.remove();
+      status.setAttribute('tabindex','-1');
+      status.focus();
     }catch(error){
       show('I could not confirm your submission. Please try again later.','error');
     }finally{
