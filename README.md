@@ -1,5 +1,5 @@
 # Ankit Yadav Portfolio
 
-A responsive portfolio covering analytics, machine learning, and data engineering projects.
+Responsive static portfolio on GitHub Pages. The homepage introduces Ankit, with individual Education, Skills, Projects, Experience and Contact pages.
 
-Open `index.html` directly, or run `python -m http.server 8000` in this directory and open `http://localhost:8000`. The site uses plain HTML and CSS and has no build dependencies.
+To preview locally: `python -m http.server 8000` and open `http://localhost:8000`.
