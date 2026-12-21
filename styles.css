@@ -12,3 +12,12 @@ body{padding-left:80px}
 @media(max-width:850px){body{padding-left:68px}.sidebar{width:68px}.sidebar nav{gap:12px}.sidebar nav a{width:44px;height:44px}.sidebar nav a[aria-current=page]::before{left:-12px}.skip{left:78px}}
 @media(max-width:560px){body{padding-left:56px}.sidebar{width:56px}.sidebar nav{gap:10px}.sidebar nav a{width:38px;height:42px;border-radius:9px}.sidebar nav a svg{width:21px;height:21px}.sidebar nav a[aria-current=page]::before{left:-9px}.shell{width:calc(100% - 28px)}.skip{left:65px}.hero h1{font-size:clamp(35px,10vw,52px);overflow-wrap:anywhere}.focus,.card{padding:18px}.contact-link{grid-template-columns:20px minmax(0,1fr);gap:10px}.contact-link>svg:last-child{display:none}.page-title h1{font-size:clamp(34px,9vw,48px)}}
 @media(max-height:410px){.sidebar nav{gap:3px}.sidebar nav a{width:36px;height:36px}.sidebar nav a svg{width:20px;height:20px}}
+
+/* Single-column homepage, with the same sidebar as all inner pages. */
+.home{display:flex;align-items:center;justify-content:center}
+.home .hero{display:flex;align-items:center;justify-content:center;width:100%;min-height:clamp(440px,74vh,850px);padding:clamp(45px,8vh,90px) 0}
+.home .intro{text-align:center;width:min(100%,760px)}
+.home .hero h1{white-space:normal;overflow-wrap:anywhere}
+.home .lead{margin:24px auto;max-width:620px}
+.home .location,.home .socials{justify-content:center}
+@media(max-width:560px){.home .hero{min-height:calc(100svh - 100px);padding:42px 0}.home .lead{margin:18px auto}.home .socials{gap:8px}}
