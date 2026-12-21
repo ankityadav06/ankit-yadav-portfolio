@@ -43,3 +43,26 @@ body{padding-left:80px}
 @media(max-width:850px){.home .hero{grid-template-columns:1fr;gap:32px;min-height:0;padding:65px 0}.home .intro{text-align:center}.home .lead{margin:20px auto}.home .location,.home .socials{justify-content:center}.home .hero h1{font-size:clamp(42px,9vw,70px)}.keyboard-scene{max-width:400px}.key-label{font-size:10px}}
 @media(max-width:560px){.home .hero{padding:38px 0;gap:22px}.home .hero h1{font-size:clamp(35px,10vw,52px)}.keyboard-scene{aspect-ratio:1.05}.keyboard-base{width:88%;gap:6px;padding:13px;border-radius:20px}.tool-key{border-radius:9px}.key-label{font-size:7px}.tool-feedback{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.tool-key,.keyboard-base{transition:none}}
+
+/* Contact form and existing social links. */
+.contact-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start;gap:22px}
+.contact-form{gap:19px;padding:clamp(20px,3vw,34px)}
+.contact-form h2{font-size:23px;margin-bottom:3px}
+.contact-form .field{width:100%;display:grid;gap:7px}
+.contact-form label{font-size:14px;font-weight:650;color:var(--ink)}
+.contact-form label>span:not(.optional){color:var(--accent)}
+.contact-form .optional{font-weight:400;color:var(--muted)}
+.contact-form input,.contact-form textarea{width:100%;font:inherit;line-height:1.5;color:var(--ink);background:#f8fafc;border:1px solid #cbd5e1;border-radius:9px;padding:11px 12px;outline:none}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px #087d7317;background:#fff}
+.contact-form textarea{resize:vertical;min-height:120px;max-height:430px}
+.contact-form .privacy-note{font-size:12px;color:var(--muted)}
+.contact-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.contact-submit{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:none;border-radius:9px;background:var(--accent);color:#fff;font:600 15px/1.4 system-ui,sans-serif;padding:13px 19px;cursor:pointer;min-height:47px}
+.contact-submit:hover{background:#08665f}
+.contact-submit:disabled{opacity:.65;cursor:wait}
+.contact-status:empty{display:none}
+.contact-status{width:100%;padding:14px;border:1px solid #b4ded6;border-radius:9px;background:#edf9f6;color:#14675e;font-size:14px;font-weight:550}
+.contact-status[data-state=error]{border-color:#f0b9b9;background:#fff3f3;color:#9a3030}
+.contact-links{display:grid;gap:16px}
+@media(max-width:850px){.contact-layout{grid-template-columns:1fr}.contact-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.contact-links{grid-template-columns:1fr}.contact-form{padding:17px}.contact-submit{width:100%}}
