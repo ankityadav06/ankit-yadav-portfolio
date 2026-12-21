@@ -1,3 +1,81 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7fa"><meta name="description" content="Ankit Yadav — Associate Data Analyst in Mumbai, India."><title>Education | Ankit Yadav</title><link rel="stylesheet" href="styles.css?v=sidebar-2"></head>
-<body><a class="skip" href="#main">Skip to content</a><aside class="sidebar" aria-label="Portfolio navigation"><nav aria-label="Main navigation"><a href="index.html" aria-label="Home" title="Home"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></a><a href="education.html" aria-label="Education" title="Education" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM5 11v6c4 3 10 3 14 0v-6M22 9v7"/></svg></a><a href="skills.html" aria-label="Skills" title="Skills"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg></a><a href="projects.html" aria-label="Projects" title="Projects"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></a><a href="experience.html" aria-label="Experience" title="Experience"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13a19 19 0 0 0 18 0M12 12v3"/></svg></a><a href="contact.html" aria-label="Contact" title="Contact"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></nav></aside><main class="shell inner" id="main"><div class="page-title"><h1>Education</h1><p>My academic background, certifications and achievements.</p></div><article class="card education-card"><p class="category">2022 – 2025</p><h2>Bachelor of Science in Data Science</h2><p class="emphasis">KES Shroff College · University of Mumbai</p><p>Completed an undergraduate degree focused on statistics, programming, data analytics and machine learning.</p><div class="chips"><span>Data Science</span><span>Statistics</span><span>Machine Learning</span><span>Python</span></div></article><div class="grid"><article class="card"><h2>Certifications</h2><ul><li>Power BI</li><li>Advanced Excel</li><li>Data Analytics Using Excel</li><li>Deloitte Australia Data Analytics Virtual Experience (Forage)</li></ul></article><article class="card"><h2>Achievements</h2><ul><li>1st Place — Dashboard Design Challenge (2025)</li><li>2nd Runner-Up — FinoThon Hackathon (2024)</li><li>3rd Place — Pizza Sales Analysis (2025)</li></ul></article></div></main></body></html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7fa"><meta name="description" content="Ankit Yadav — Associate Data Analyst in Mumbai, India."><title>Education | Ankit Yadav</title><link rel="stylesheet" href="styles.css?v=sidebar-2"><style>
+.academics-page .page-title{margin-bottom:24px}
+.academic-tabs{display:flex;flex-wrap:wrap;gap:6px;padding:5px;border:1px solid var(--line);border-radius:12px;background:#fff;width:max-content;max-width:100%;margin-bottom:24px}
+.academic-tab{padding:10px 20px;border:0;border-radius:8px;background:transparent;color:var(--muted);font:600 14px/1.4 system-ui,sans-serif;cursor:pointer;transition:color .15s,background .15s}
+.academic-tab:hover{color:var(--accent);background:#eef8f6}
+.academic-tab[aria-pressed=true]{background:var(--accent);color:#fff}
+.academic-tab:focus-visible{outline:3px solid #0c8b81;outline-offset:2px}
+.academic-panel{display:grid;gap:14px;max-width:840px}
+.academic-card.card{display:block;padding:24px 28px}
+.academic-head{display:flex;align-items:center;gap:16px;min-width:0}
+.academic-info{flex:1;min-width:0;overflow-wrap:anywhere}
+.academic-info h2{font-size:19px;color:var(--ink);margin:0}
+.academic-info p{font-size:14px;margin-top:4px}
+.academic-info a:hover{text-decoration:underline;color:var(--accent)}
+.academic-icon{flex:none;display:grid;place-items:center;position:relative;width:54px;height:54px;border:1px solid var(--line);border-radius:12px;background:#f1f8f7;color:var(--accent);font-size:19px;font-weight:750;overflow:hidden}
+.academic-icon svg{width:27px;height:27px}
+.academic-icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4px;background:#fff}
+.academic-icon.trophy{background:#fff7e5;border-color:#f3dfba;color:#b58316}
+.academic-icon.bronze{background:#fff4e9;border-color:#ebd4be;color:#b87333}
+.degree-detail{border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
+.degree-detail h3{font-size:22px;line-height:1.3;margin:0 0 6px;letter-spacing:-.025em}
+.degree-date{font-size:14px;color:var(--muted)}
+.degree-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:14px}
+.degree-grade{font-size:15px;font-weight:700;color:var(--ink)!important}
+.academic-badge{display:inline-flex;padding:4px 10px;border-radius:7px;font-size:12px;font-weight:700;background:#e8f6f2;color:var(--accent)}
+.academic-link{color:var(--accent);font-size:13px;font-weight:650;white-space:nowrap}
+.academic-link:hover{text-decoration:underline}
+.academic-state{color:var(--muted);padding:12px 0}
+@media(max-width:600px){.academic-tabs{width:100%;gap:3px}.academic-tab{flex:1;padding:9px 7px;font-size:12px}.academic-card.card{padding:17px 15px}.academic-icon{width:43px;height:43px}.academic-head{gap:11px;flex-wrap:wrap}.academic-info h2{font-size:16px}.degree-detail h3{font-size:19px}.academic-link{margin-left:54px}}
+@media(prefers-reduced-motion:reduce){.academic-tab{transition:none}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><aside class="sidebar" aria-label="Portfolio navigation"><nav aria-label="Main navigation"><a href="index.html" aria-label="Home" title="Home"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></a><a href="education.html" aria-label="Education" title="Education" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM5 11v6c4 3 10 3 14 0v-6M22 9v7"/></svg></a><a href="skills.html" aria-label="Skills" title="Skills"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg></a><a href="projects.html" aria-label="Projects" title="Projects"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></a><a href="experience.html" aria-label="Experience" title="Experience"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13a19 19 0 0 0 18 0M12 12v3"/></svg></a><a href="contact.html" aria-label="Contact" title="Contact"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></nav></aside><main class="shell inner academics-page" id="main"><div class="page-title"><h1>Education</h1><p>My academic background, certifications and achievements.</p></div><div class="academic-tabs" role="group" aria-label="Academic sections"><button type="button" class="academic-tab" data-section="education" aria-pressed="true">Education</button><button type="button" class="academic-tab" data-section="certifications" aria-pressed="false">Certifications</button><button type="button" class="academic-tab" data-section="achievements" aria-pressed="false">Achievements</button></div><div class="academic-panel" id="academic-panel" aria-label="Education" aria-busy="true"><p class="academic-state" role="status">Loading education…</p></div></main><script src="tools-config.js?v=2"></script><script>
+(() => {
+'use strict';
+const panel=document.getElementById('academic-panel'),buttons=[...document.querySelectorAll('.academic-tab')];
+const fields={education:'college_name,university,degree,start_date,end_date,grade,status,logo_url,website_url',certifications:'certificate_name,issuer,completion_date,certificate_url',achievements:'achievement_name,rank,year,achievement_url'};
+const labels={education:'Education',certifications:'Certifications',achievements:'Achievements'};
+const el=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;};
+const safeUrl=value=>{try{const url=new URL(value);return url.protocol==='https:'?url.href:null;}catch{return null;}};
+const dateLabel=value=>new Date(value+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',year:'numeric',timeZone:'UTC'});
+const paths={education:'<path d="m2 9 10-5 10 5-10 5zM5 11v6c4 3 10 3 14 0v-6M22 9v7"/>',certifications:'<circle cx="12" cy="8" r="6"/><path d="m8 13-2 9 6-3 6 3-2-9"/>',achievements:'<path d="M8 3h8v7a4 4 0 0 1-8 0V3ZM8 5H3v3a5 5 0 0 0 5 5M16 5h5v3a5 5 0 0 1-5 5M12 14v5m-5 2h10"/>'};
+function icon(kind,logoUrl,rank){
+ const container=el('span','academic-icon'+(kind==='achievements'?(/runner|third|3rd/i.test(rank||'')?' trophy bronze':' trophy'):''));container.setAttribute('aria-hidden','true');
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.6');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.innerHTML=paths[kind];container.append(svg);
+ const url=safeUrl(logoUrl);if(url){const img=el('img');img.alt='';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.remove(),{once:true});img.src=url;container.append(img);}
+ return container;
+}
+function anchor(text,url,cls){const a=el('a',cls||'',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
+function educationCard(r){
+ const card=el('article','card academic-card'),head=el('div','academic-head'),info=el('div','academic-info'),title=el('h2'),url=safeUrl(r.website_url);
+ if(url)title.append(anchor(r.college_name,url));else title.textContent=r.college_name;
+ info.append(title);if(r.university)info.append(el('p','',r.university));head.append(icon('education',r.logo_url),info);
+ const detail=el('div','degree-detail');detail.append(el('h3','',r.degree),el('p','degree-date',dateLabel(r.start_date)+' – '+(r.end_date?dateLabel(r.end_date):'Present')));
+ if(r.grade||r.status){const bottom=el('div','degree-bottom');if(r.grade)bottom.append(el('p','degree-grade',r.grade));if(r.status)bottom.append(el('span','academic-badge',r.status));detail.append(bottom);}
+ card.append(head,detail);return card;
+}
+function recordCard(r,kind){
+ const cert=kind==='certifications',name=cert?r.certificate_name:r.achievement_name,metadata=cert?[r.issuer,r.completion_date?dateLabel(r.completion_date):null]:[r.rank,r.year];
+ const card=el('article','card academic-card'),head=el('div','academic-head'),info=el('div','academic-info');
+ info.append(el('h2','',name));const meta=metadata.filter(Boolean).join(' · ');if(meta)info.append(el('p','',meta));
+ head.append(icon(kind,null,r.rank),info);const url=safeUrl(cert?r.certificate_url:r.achievement_url);if(url)head.append(anchor(cert?'View certificate ↗':'View achievement ↗',url,'academic-link'));card.append(head);return card;
+}
+let generation=0;
+async function load(section){
+ const current=++generation;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.section===section)));
+ panel.setAttribute('aria-label',labels[section]);panel.setAttribute('aria-busy','true');panel.replaceChildren(el('p','academic-state','Loading '+labels[section].toLowerCase()+'…'));
+ try{
+ const cfg=window.PORTFOLIO_TOOLS_CONFIG||{};if(!cfg.url||!cfg.publishableKey)throw Error('Missing configuration');
+ const url=new URL('/rest/v1/'+section,cfg.url);if(url.protocol!=='https:')throw Error('HTTPS required');url.searchParams.set('select',fields[section]);url.searchParams.set('order','sort_order.asc,id.asc');
+ const headers={apikey:cfg.publishableKey};if(cfg.publishableKey.startsWith('eyJ'))headers.Authorization='Bearer '+cfg.publishableKey;
+ const response=await fetch(url,{headers,cache:'no-store'});if(!response.ok)throw Error('Request failed');const rows=await response.json();if(!Array.isArray(rows))throw Error('Invalid response');
+ if(current!==generation)return;
+ panel.replaceChildren(...(rows.length?rows.map(r=>section==='education'?educationCard(r):recordCard(r,section)):[el('p','academic-state','No '+labels[section].toLowerCase()+' added yet.')]));
+ }catch(error){if(current===generation)panel.replaceChildren(el('p','academic-state','Unable to load this section. Please try again.'));}
+ finally{if(current===generation)panel.setAttribute('aria-busy','false');}
+}
+buttons.forEach(button=>button.addEventListener('click',()=>load(button.dataset.section)));
+load('education');
+})();
+</script></body></html>
