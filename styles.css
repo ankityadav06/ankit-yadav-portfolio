@@ -66,3 +66,7 @@ body{padding-left:80px}
 .contact-links{display:grid;gap:16px}
 @media(max-width:850px){.contact-layout{grid-template-columns:1fr}.contact-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.contact-links{grid-template-columns:1fr}.contact-form{padding:17px}.contact-submit{width:100%}}
+
+/* Contact page focuses solely on the enquiry form. */
+.contact-page .page-title,.contact-page .contact-layout{width:min(100%,680px);margin-inline:auto}
+.contact-page .contact-layout{grid-template-columns:minmax(0,1fr)}
