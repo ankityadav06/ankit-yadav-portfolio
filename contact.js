@@ -32,7 +32,6 @@
       show('Thank you! Your form has been submitted successfully. I will get back to you within 24 hours.','success');
       form.before(status);
       form.remove();
-      document.querySelector('.contact-page .page-title')?.remove();
       status.setAttribute('tabindex','-1');
       status.focus();
     }catch(error){
