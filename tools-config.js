@@ -1,3 +1,2 @@
-// Only use the Supabase public project URL and publishable (or legacy anon) key.
-// Never use a secret or service-role key in a public website.
-window.PORTFOLIO_TOOLS_CONFIG = Object.freeze({ url: "", publishableKey: "" });
+// Public client credentials for the read-only tools catalog. Never use a secret key.
+window.PORTFOLIO_TOOLS_CONFIG = Object.freeze({"url":"https://doojotgnyccjoioeykqo.supabase.co","publishableKey":"sb_publishable_pl42N8EHJDq2sziQbpQMJw_8uIxLWD4"});
