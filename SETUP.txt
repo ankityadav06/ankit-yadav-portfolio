@@ -1,0 +1,177 @@
+ANKIT YADAV PORTFOLIO — PC SETUP GUIDE
+========================================
+Repository: https://github.com/ankityadav06/ankit-yadav-portfolio
+Live website: https://ankityadav06.github.io/ankit-yadav-portfolio/
+
+1. INSTALL REQUIRED SOFTWARE (WINDOWS)
+-------------------------------------
+Install Git: https://git-scm.com/downloads
+Install Python 3: https://www.python.org/downloads/windows/
+During Python installation, enable "Add Python to PATH" if offered.
+Optional editor: VS Code (https://code.visualstudio.com/).
+
+Open Command Prompt or PowerShell and check:
+  git --version
+  py --version
+
+The portfolio uses plain HTML, CSS and JavaScript, with Supabase for data.
+There is no Node.js, npm install, React build, or Python backend required.
+Python is used only as a local static web server.
+
+2. CLONE THE REPOSITORY
+-----------------------
+Open a terminal in the folder where you want to keep the project:
+  git clone https://github.com/ankityadav06/ankit-yadav-portfolio.git
+  cd ankit-yadav-portfolio
+
+If you already cloned it, open that folder and run:
+  git status
+  git pull origin main
+Do not overwrite or discard any uncommitted local edits without backing them up.
+
+Alternatively, use GitHub > Code > Download ZIP, then extract the ZIP.
+Open the extracted folder in VS Code.
+
+3. CHOOSE THE SUPABASE CONNECTION
+---------------------------------
+OPTION A — REUSE YOUR EXISTING DATABASE (RECOMMENDED)
+The repository already contains the existing project's public URL and
+publishable client key in tools-config.js. Leave this file unchanged.
+Your current database is the ankit-portfolio project:
+  https://supabase.com/dashboard/project/doojotgnyccjoioeykqo
+Do not execute setup.sql against it; all eight tables already exist.
+Your local site will read the same public records as the hosted site, and
+contact form submissions from localhost will be stored in the live contact table.
+
+OPTION B — CREATE AN INDEPENDENT TEST DATABASE
+Sign in at https://supabase.com/dashboard and create a new project in your
+organization. Choose an available plan and region; check any cost first.
+Wait for the project to finish provisioning.
+
+In the new project's SQL Editor:
+  a. Open supabase/setup.sql from the cloned repository.
+  b. Copy the complete SQL file into a new SQL query.
+  c. Run it ONCE, only in a fresh empty project.
+  d. In Table Editor, verify all eight tables exist.
+The script creates the schema, validation, RLS policies and a snapshot of
+the public portfolio data. It does not copy any private contact submissions.
+The existing live database is not modified by creating this separate project.
+
+Copy the new project's Project URL and publishable API key from its Connect
+dialog or project's API Keys settings. Ensure its Data API is enabled.
+Open tools-config.js and replace the URL and publishableKey values with the
+new project's values, for example:
+
+  window.PORTFOLIO_TOOLS_CONFIG = Object.freeze({
+    url: "https://YOUR_PROJECT_REF.supabase.co",
+    publishableKey: "YOUR_PUBLISHABLE_KEY"
+  });
+
+Use only the publishable key (or legacy anon key if necessary).
+NEVER use a secret key, service_role key, database password or other
+private credential in the public frontend or Git repository.
+Keep a local-only test project's configuration out of commits to main unless
+you deliberately want the live website to use that same test database.
+
+4. START THE WEBSITE LOCALLY
+----------------------------
+From the repository root (the folder containing index.html):
+  py -m http.server 8000
+
+If py is not available, try:
+  python -m http.server 8000
+
+Open in your browser:
+  http://localhost:8000/
+
+Keep the terminal running while using the site.
+Press Ctrl+C in that terminal to stop the server.
+If port 8000 is in use, use 8001 in the command and URL.
+Do not open index.html directly via file:// for normal development.
+
+5. CHECK EACH PAGE
+------------------
+Home: http://localhost:8000/index.html
+Education: http://localhost:8000/education.html
+Skills: http://localhost:8000/skills.html
+Projects: http://localhost:8000/projects.html
+Experience: http://localhost:8000/experience.html
+Contact: http://localhost:8000/contact.html
+
+Verify the tool keyboard, academic tabs, category filters, project cards,
+experience company timeline, and form validation.
+Only test contact submission in your test database if possible. If using
+the live database, use clearly marked dummy details and delete the test
+record from the Contact table afterwards. Do not submit another person's
+personal information. A successful submission should show the thank-you
+message and Back to Home button; the real data is saved to contact.
+Automatic email notifications are not configured.
+
+6. HOW TO UPDATE CONTENT (NO CODE CHANGES)
+-----------------------------------------
+Open the appropriate Supabase project's Table Editor.
+Insert, edit or delete a row, then refresh the website.
+
+tools          Homepage keyboard: tool_name, icon_code (up to 9 visible).
+skills         skill_name, category, icon_code, sort_order.
+projects       project_name, category, description, tools, project_url,
+               link_label, sort_order.
+experience     company_name, role, start_date, end_date, employment_type,
+               location, company_url, logo_url.
+education      college_name, university, degree, start_date, end_date,
+               grade, status, logo_url, website_url, sort_order.
+certifications certificate_name, issuer, completion_date, certificate_url,
+               sort_order.
+achievements   achievement_name, rank, year, achievement_url, sort_order.
+contact        Visitor enquiries: full_name, email, message, created_at.
+               Read them privately in the dashboard; do not publish them.
+
+For experience: use the same company name for multiple roles. Leave end_date
+empty for a current role. Dates use YYYY-MM-DD. For projects, skills and
+academic tables, smaller sort_order values appear first.
+Only include content that you want to publish on the public website.
+Certificate links should not expose private information. Use HTTPS URLs.
+Icon codes are technology slugs; unsupported skill icons use a monogram.
+
+7. CODE CHANGES AND GITHUB DEPLOYMENT
+------------------------------------
+Use the existing six HTML files for page layout, styles.css for common
+styles, tools.js for the homepage keyboard and contact.js for the form.
+Database connections use tools-config.js. Other pages read Supabase via
+their page scripts.
+
+After editing code, review the changes locally:
+  git status
+  git diff
+
+Stage only the files that you intend to publish:
+  git add <file-name>
+  git commit -m "Describe your change"
+  git push origin main
+
+GitHub may ask you to authenticate securely. Make sure you are pushing to
+the intended repository and branch. Do not commit secret credentials or
+test database connection changes to the live branch.
+
+GitHub Pages is already configured for this portfolio. For a new repository,
+go to Settings > Pages, choose Deploy from a branch, select main and / (root),
+then save. Wait for the deployment in the Actions tab.
+Database content changes alone do NOT require a Git commit or redeployment.
+
+8. TROUBLESHOOTING
+------------------
+If a page is blank or shows a loading error:
+  - Make sure the local server is running and the correct URL is open.
+  - Check internet access and whether the Supabase project is active.
+  - Check the URL and public key in tools-config.js.
+  - In the browser, press F12 and check Console and Network for errors.
+  - Check table and column names, Data API settings, and RLS policies.
+  - Public content tables must allow SELECT only for site visitors.
+  - The contact table must allow INSERT of full_name, email and message only.
+    Never give public visitors SELECT access to contact enquiries.
+  - If a third-party logo does not load, the site uses a fallback icon.
+  - Try Ctrl+F5 to reload cached website files.
+
+Database setup.sql is for a new database only, not an upgrade script or a
+complete backup of your private data. For database backups, use Supabase's
+own secure backup or export process and keep private contact data out of Git.
