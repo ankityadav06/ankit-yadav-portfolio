@@ -1,9 +1,9 @@
 # Ankit Yadav Portfolio
 
-Responsive static portfolio on GitHub Pages. The homepage introduces Ankit, with individual Education, Skills, Projects, Experience and Contact pages.
+A responsive HTML, CSS and JavaScript portfolio, hosted on GitHub Pages and powered by Supabase.
 
-To preview locally: `python -m http.server 8000` and open `http://localhost:8000`.
+- [Live portfolio](https://ankityadav06.github.io/ankit-yadav-portfolio/)
+- [Complete Windows PC setup guide](SETUP.txt)
+- [Database setup script for a new Supabase project](supabase/setup.sql)
 
-## Database-driven tool keyboard
-
-Run `supabase/tools.sql` in a dedicated Supabase project's SQL Editor. The `tools` table has `tool_name` and `icon_code`; browser access is SELECT-only under RLS. Set the project URL and **publishable** (or legacy anon) key in `tools-config.js`. Do not use secret or service-role keys. The site fetches up to nine rows from the Supabase REST API, ordered by tool name, and maps approved icon codes to local icons. With no connection, the page explicitly shows preview tools.
+The existing database is already configured. Run the SQL script only for a fresh project. Public content is read-only for visitors; contact submissions are private.
