@@ -60,5 +60,7 @@
       source.textContent='Preview tools · database unavailable';
     }
   }
+  // Render the single local preview dataset until the database responds.
+  render(fallbackRows);
   loadTools();
 })();
